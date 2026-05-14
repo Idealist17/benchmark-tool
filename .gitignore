@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+artifacts/
+out/
+
+# Python build/runtime noise
+*.pyc
+*.pyo
+*.pyd
